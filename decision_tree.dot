@@ -1,0 +1,33 @@
+digraph Tree {
+node [shape=box, style="filled, rounded", color="black", fontname="helvetica"] ;
+edge [fontname="helvetica"] ;
+0 [label=<thal &le; 4.5<br/>gini = 0.497<br/>samples = 242<br/>value = [131, 111]<br/>class = No disease>, fillcolor="#fbece1"] ;
+1 [label=<ca &le; 0.5<br/>gini = 0.344<br/>samples = 136<br/>value = [106, 30]<br/>class = No disease>, fillcolor="#eca571"] ;
+0 -> 1 [labeldistance=2.5, labelangle=45, headlabel="True"] ;
+2 [label=<age &le; 57.5<br/>gini = 0.201<br/>samples = 97<br/>value = [86, 11]<br/>class = No disease>, fillcolor="#e89152"] ;
+1 -> 2 ;
+3 [label=<gini = 0.084<br/>samples = 68<br/>value = [65, 3]<br/>class = No disease>, fillcolor="#e68742"] ;
+2 -> 3 ;
+4 [label=<gini = 0.4<br/>samples = 29<br/>value = [21, 8]<br/>class = No disease>, fillcolor="#efb184"] ;
+2 -> 4 ;
+5 [label=<cp &le; 3.5<br/>gini = 0.5<br/>samples = 39<br/>value = [20, 19]<br/>class = No disease>, fillcolor="#fef9f5"] ;
+1 -> 5 ;
+6 [label=<gini = 0.386<br/>samples = 23<br/>value = [17, 6]<br/>class = No disease>, fillcolor="#eead7f"] ;
+5 -> 6 ;
+7 [label=<gini = 0.305<br/>samples = 16<br/>value = [3, 13]<br/>class = Disease>, fillcolor="#67b4eb"] ;
+5 -> 7 ;
+8 [label=<cp &le; 3.5<br/>gini = 0.36<br/>samples = 106<br/>value = [25, 81]<br/>class = Disease>, fillcolor="#76bbed"] ;
+0 -> 8 [labeldistance=2.5, labelangle=-45, headlabel="False"] ;
+9 [label=<ca &le; 0.5<br/>gini = 0.5<br/>samples = 34<br/>value = [17, 17]<br/>class = No disease>, fillcolor="#ffffff"] ;
+8 -> 9 ;
+10 [label=<gini = 0.454<br/>samples = 23<br/>value = [15, 8]<br/>class = No disease>, fillcolor="#f3c4a3"] ;
+9 -> 10 ;
+11 [label=<gini = 0.298<br/>samples = 11<br/>value = [2, 9]<br/>class = Disease>, fillcolor="#65b3eb"] ;
+9 -> 11 ;
+12 [label=<oldpeak &le; 0.45<br/>gini = 0.198<br/>samples = 72<br/>value = [8, 64]<br/>class = Disease>, fillcolor="#52a9e8"] ;
+8 -> 12 ;
+13 [label=<gini = 0.492<br/>samples = 16<br/>value = [7, 9]<br/>class = Disease>, fillcolor="#d3e9f9"] ;
+12 -> 13 ;
+14 [label=<gini = 0.035<br/>samples = 56<br/>value = [1, 55]<br/>class = Disease>, fillcolor="#3d9fe5"] ;
+12 -> 14 ;
+}
